@@ -12,15 +12,15 @@ if (import.meta.client) {
 }
 
 useSeoMeta({
-  title: 'Swarasa — Portfolio Website & Showcase Karya',
-  ogTitle: 'Swarasa — Portfolio Website & Showcase Karya',
-  description: 'Swarasa adalah portfolio showcase website yang menampilkan berbagai proyek website profesional — company profile, toko online, aplikasi web, dan lainnya.',
-  ogDescription: 'Swarasa adalah portfolio showcase website yang menampilkan berbagai proyek website profesional.',
+  title: 'Orcanity — Portfolio Website & Showcase Karya',
+  ogTitle: 'Orcanity — Portfolio Website & Showcase Karya',
+  description: 'Orcanity adalah portfolio showcase website yang menampilkan berbagai proyek website profesional — company profile, toko online, aplikasi web, dan lainnya.',
+  ogDescription: 'Orcanity adalah portfolio showcase website yang menampilkan berbagai proyek website profesional.',
   ogUrl: 'https://karyasilo.vercel.app',
   ogType: 'website',
   twitterCard: 'summary_large_image',
-  twitterTitle: 'Swarasa — Portfolio Website & Showcase Karya',
-  twitterDescription: 'Swarasa: portfolio showcase website profesional.',
+  twitterTitle: 'Orcanity — Portfolio Website & Showcase Karya',
+  twitterDescription: 'Orcanity: portfolio showcase website profesional.',
 })
 
 const impactStats = [
@@ -130,9 +130,9 @@ onMounted(async () => {
     <div ref="heroContainer" class="relative overflow-hidden flex flex-col justify-start pt-8 md:pt-16 bg-white selection:bg-primary-500/30">
       <div class="absolute inset-0 pointer-events-none z-0 overflow-hidden">
         <div class="hero-blob absolute top-[-5%] left-[5%] w-[45%] h-[45%] bg-primary-500/10 blur-[130px] rounded-full mix-blend-multiply opacity-60" />
-        <div class="hero-blob absolute top-[0%] right-[5%] w-[35%] h-[35%] bg-red-500/10 blur-[110px] rounded-full opacity-40" />
+        <div class="hero-blob absolute top-[0%] right-[5%] w-[35%] h-[35%] bg-sky-500/10 blur-[110px] rounded-full opacity-40" />
         <div class="hero-blob absolute bottom-[0%] left-[25%] w-[40%] h-[40%] bg-indigo-500/5 blur-[90px] rounded-full opacity-30" />
-        <div class="absolute inset-0 opacity-[0.08]" style="background-image: radial-gradient(circle, #EF4444 1px, transparent 1px); background-size: 28px 28px;" />
+        <div class="absolute inset-0 opacity-[0.08]" style="background-image: radial-gradient(circle, #38BDF8 1px, transparent 1px); background-size: 28px 28px;" />
       </div>
 
       <section class="relative z-10 px-8 sm:px-16 py-12 md:py-24 flex flex-col items-center text-center max-w-5xl mx-auto">
@@ -151,7 +151,7 @@ onMounted(async () => {
         </h1>
 
         <p class="text-sm md:text-base lg:text-lg text-gray-600 max-w-2xl mx-auto mb-10 leading-relaxed font-medium">
-          Selamat datang di Swarasa &mdash; portfolio yang menampilkan berbagai proyek website profesional yang telah saya buat. Dari company profile, toko online, hingga sistem informasi terpadu.
+          Selamat datang di Orcanity &mdash; portfolio yang menampilkan berbagai proyek website profesional yang telah saya buat. Dari company profile, toko online, hingga sistem informasi terpadu.
         </p>
 
         <div class="flex flex-wrap justify-center gap-4">
@@ -206,20 +206,20 @@ onMounted(async () => {
               <div class="flex flex-col border-t border-zinc-200 divide-y divide-zinc-200">
                 <button
                   class="group w-full px-5 py-3.5 flex items-center gap-3 text-left text-sm font-semibold transition-colors cursor-pointer"
-                  :class="filterCategory === null ? 'bg-red-500 text-white' : 'bg-white text-zinc-700 hover:bg-red-50 hover:text-red-600'"
+                  :class="filterCategory === null ? 'bg-sky-500 text-white' : 'bg-white text-zinc-700 hover:bg-sky-50 hover:text-sky-600'"
                   @click="filterCategory = null"
                 >
-                  <UIcon name="i-lucide-layout-grid" class="w-4 h-4 shrink-0 transition-colors" :class="filterCategory === null ? 'text-white' : 'text-zinc-500 group-hover:text-red-500'" />
+                  <UIcon name="i-lucide-layout-grid" class="w-4 h-4 shrink-0 transition-colors" :class="filterCategory === null ? 'text-white' : 'text-zinc-500 group-hover:text-sky-500'" />
                   <span>Semua</span>
                 </button>
                 <button
                   v-for="cat in categories"
                   :key="cat.name"
                   class="group w-full px-5 py-3.5 flex items-center gap-3 text-left text-sm font-semibold transition-colors cursor-pointer"
-                  :class="filterCategory === cat.name ? 'bg-red-500 text-white' : 'bg-white text-zinc-700 hover:bg-red-50 hover:text-red-600'"
+                  :class="filterCategory === cat.name ? 'bg-sky-500 text-white' : 'bg-white text-zinc-700 hover:bg-sky-50 hover:text-sky-600'"
                   @click="filterCategory = cat.name"
                 >
-                  <UIcon :name="cat.icon" class="w-4 h-4 shrink-0 transition-colors" :class="filterCategory === cat.name ? 'text-white' : 'text-zinc-500 group-hover:text-red-500'" />
+                  <UIcon :name="cat.icon" class="w-4 h-4 shrink-0 transition-colors" :class="filterCategory === cat.name ? 'text-white' : 'text-zinc-500 group-hover:text-sky-500'" />
                   <span>{{ cat.name }}</span>
                 </button>
               </div>
@@ -239,7 +239,7 @@ onMounted(async () => {
                   <div class="flex lg:hidden items-center gap-1.5">
                     <button
                       class="px-3.5 py-1 rounded-full text-xs font-semibold transition-colors cursor-pointer"
-                      :class="filterCategory === null ? 'bg-red-500 text-white' : 'text-zinc-600 hover:bg-red-50 hover:text-red-600'"
+                      :class="filterCategory === null ? 'bg-sky-500 text-white' : 'text-zinc-600 hover:bg-sky-50 hover:text-sky-600'"
                       @click="filterCategory = null"
                     >
                       Semua
@@ -248,7 +248,7 @@ onMounted(async () => {
                       v-for="cat in categories"
                       :key="cat.name"
                       class="px-3.5 py-1 rounded-full text-xs font-semibold transition-colors cursor-pointer"
-                      :class="filterCategory === cat.name ? 'bg-red-500 text-white' : 'text-zinc-600 hover:bg-red-50 hover:text-red-600'"
+                      :class="filterCategory === cat.name ? 'bg-sky-500 text-white' : 'text-zinc-600 hover:bg-sky-50 hover:text-sky-600'"
                       @click="filterCategory = cat.name"
                     >
                       {{ cat.name }}

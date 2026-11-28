@@ -11,7 +11,7 @@ const sectionRef = ref<HTMLElement | null>(null)
 const communities = [
   {
     name: 's/swarasa',
-    desc: 'All things Swarasa',
+    desc: 'All things Orcanity',
     members: '+12.5K members',
     banner: 'https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=800&q=80',
     icon: 'i-lucide-sparkles',
@@ -24,16 +24,16 @@ const communities = [
     members: '+8.4K members',
     banner: 'https://images.unsplash.com/photo-1515187029135-18ee286d815b?w=800&q=80',
     icon: 'i-lucide-users',
-    badgeClass: 'bg-zinc-950 text-red-500 border-zinc-950',
+    badgeClass: 'bg-zinc-950 text-sky-500 border-zinc-950',
     link: '#'
   },
   {
     name: 's/swarasadev',
-    desc: 'Focused on Swarasa development',
+    desc: 'Focused on Orcanity development',
     members: '+4.2K members',
     banner: 'https://images.unsplash.com/photo-1531482615713-2afd69097998?w=800&q=80',
     icon: 'i-lucide-code-2',
-    badgeClass: 'bg-red-600 text-white border-red-600',
+    badgeClass: 'bg-sky-600 text-white border-sky-600',
     link: '#'
   }
 ]
@@ -74,7 +74,7 @@ onMounted(async () => {
           Join an online community
         </h2>
         <p class="text-sm md:text-base text-zinc-600 leading-relaxed">
-          Temukan komunitas Anda dan berpartisipasi bersama developer, kreator, serta penggiat teknologi di ekosistem Swarasa.
+          Temukan komunitas Anda dan berpartisipasi bersama developer, kreator, serta penggiat teknologi di ekosistem Orcanity.
         </p>
       </div>
 
@@ -104,7 +104,7 @@ onMounted(async () => {
             </div>
 
             <div class="min-w-0">
-              <h3 class="text-lg font-extrabold text-zinc-950 group-hover:text-red-600 transition-colors truncate">
+              <h3 class="text-lg font-extrabold text-zinc-950 group-hover:text-sky-600 transition-colors truncate">
                 {{ item.name }}
               </h3>
               <p class="text-xs sm:text-sm text-zinc-600 mt-0.5">
@@ -123,7 +123,7 @@ onMounted(async () => {
         <a
           href="https://wa.me/6285187153883"
           target="_blank"
-          class="inline-flex items-center justify-center px-7 py-3.5 rounded-lg bg-red-600 hover:bg-red-700 text-white text-sm font-bold shadow-sm transition-all active:scale-95"
+          class="inline-flex items-center justify-center px-7 py-3.5 rounded-lg bg-sky-600 hover:bg-sky-700 text-white text-sm font-bold shadow-sm transition-all active:scale-95"
         >
           See all communities
         </a>

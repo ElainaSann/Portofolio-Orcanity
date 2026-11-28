@@ -77,11 +77,11 @@ const columns = computed(() => [
         <div class="lg:col-span-5 relative py-16 lg:py-24 flex flex-col justify-between">
           <div class="relative z-10 space-y-10">
             <h2 class="text-3xl md:text-5xl font-extrabold tracking-tight text-zinc-950">
-              Swarasa Ecosystem
+              Orcanity Ecosystem
             </h2>
 
             <div class="flex items-start gap-5">
-              <div class="w-12 h-12 rounded-xl bg-red-600 text-white flex items-center justify-center shrink-0 shadow-sm">
+              <div class="w-12 h-12 rounded-xl bg-sky-600 text-white flex items-center justify-center shrink-0 shadow-sm">
                 <UIcon :name="activeItem?.icon || 'i-lucide-box'" class="w-6 h-6" />
               </div>
 
@@ -101,7 +101,7 @@ const columns = computed(() => [
             <svg viewBox="0 0 420 180" class="w-full max-w-[420px] h-auto" fill="none">
               <defs>
                 <pattern id="globe-dots" x="0" y="0" width="10" height="10" patternUnits="userSpaceOnUse">
-                  <circle cx="2" cy="2" r="1.2" fill="#DC2626" opacity="0.45" />
+                  <circle cx="2" cy="2" r="1.2" fill="#0EA5E9" opacity="0.45" />
                 </pattern>
                 <radialGradient id="globe-fade" cx="50%" cy="100%" r="75%">
                   <stop offset="0%" stop-color="white" stop-opacity="1" />
@@ -148,8 +148,8 @@ const columns = computed(() => [
                   <div
                     class="w-12 h-12 rounded-xl flex items-center justify-center transition-colors duration-200"
                     :class="activeId === item.id
-                      ? 'bg-red-600 text-white'
-                      : 'bg-red-500/90 text-white/95 group-hover:bg-red-600'"
+                      ? 'bg-sky-600 text-white'
+                      : 'bg-sky-500/90 text-white/95 group-hover:bg-sky-600'"
                   >
                     <UIcon :name="item.icon" class="w-6 h-6" />
                   </div>

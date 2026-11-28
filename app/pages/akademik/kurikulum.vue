@@ -2,10 +2,10 @@
 import { useSeoMeta } from '#imports'
 
 useSeoMeta({
- title: 'Tentang Swarasa',
- description: 'Informasi lengkap tentang Swarasa — jasa pembuatan website, hosting, domain, game server, dan aplikasi Android di Semarang, Indonesia.',
- ogTitle: 'Tentang Swarasa — Solusi Digital Terpercaya',
- ogDescription: 'Pelajari lebih lanjut tentang Swarasa dan layanan digital yang kami tawarkan untuk bisnis Anda.',
+ title: 'Tentang Orcanity',
+ description: 'Informasi lengkap tentang Orcanity — jasa pembuatan website, hosting, domain, game server, dan aplikasi Android di Semarang, Indonesia.',
+ ogTitle: 'Tentang Orcanity — Solusi Digital Terpercaya',
+ ogDescription: 'Pelajari lebih lanjut tentang Orcanity dan layanan digital yang kami tawarkan untuk bisnis Anda.',
  ogImage: '/logo.png',
  twitterCard: 'summary_large_image',
  robots: 'index, follow'

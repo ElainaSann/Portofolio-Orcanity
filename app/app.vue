@@ -8,10 +8,10 @@ useHead(() => ({
     { charset: 'utf-8' },
     { name: 'viewport', content: 'width=device-width, initial-scale=1' },
     { key: 'theme-color', name: 'theme-color', content: 'white' },
-    { name: 'application-name', content: 'Swarasa' },
-    { name: 'author', content: 'Swarasa' },
+    { name: 'application-name', content: 'Orcanity' },
+    { name: 'author', content: 'Orcanity' },
     { name: 'robots', content: 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' },
-    { name: 'generator', content: 'Swarasa Portfolio 1.0' },
+    { name: 'generator', content: 'Orcanity Portfolio 1.0' },
   ],
 
   link: [
@@ -24,7 +24,7 @@ useHead(() => ({
       innerHTML: JSON.stringify({
         '@context': 'https://schema.org',
         '@type': 'Organization',
-        name: 'Swarasa',
+        name: 'Orcanity',
         url: 'https://karyasilo.vercel.app',
         description: 'Portfolio showcase website karya Silo Kusuma — menampilkan berbagai proyek website profesional.',
         address: {
@@ -52,7 +52,7 @@ useHead(() => ({
 }))
 
 useSeoMeta({
-  titleTemplate: '%s - Swarasa',
+  titleTemplate: '%s - Orcanity',
   ogImage: '/logo.png',
   twitterImage: '/logo.png',
   twitterCard: 'summary_large_image'

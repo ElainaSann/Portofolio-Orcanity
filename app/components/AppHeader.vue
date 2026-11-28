@@ -131,7 +131,7 @@ onUnmounted(() => {
         </div>
 
         <div class="mob-item px-5 py-4 border-t border-border/40 flex items-center justify-between">
-          <span class="text-xs text-muted-foreground">&copy; Swarasa 2026</span>
+          <span class="text-xs text-muted-foreground">&copy; Orcanity 2026</span>
         </div>
       </div>
     </div>

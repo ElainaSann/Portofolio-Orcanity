@@ -54,7 +54,7 @@ const onLinkEnter = (e: MouseEvent) => {
   gsap.to(el, {
     x: 8,
     scale: 1.05,
-    color: '#EF4444',
+    color: '#38BDF8',
     duration: 0.5,
     ease: "elastic.out(1, 0.5)"
   })
@@ -117,7 +117,7 @@ const onSocialMove = (e: MouseEvent) => {
     x: mouseX * 0.4,
     y: mouseY * 0.4,
     scale: 1.2,
-    color: '#EF4444',
+    color: '#38BDF8',
     duration: 0.3,
     ease: "power2.out"
   })

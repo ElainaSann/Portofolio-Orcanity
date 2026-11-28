@@ -100,7 +100,7 @@ onMounted(async () => {
             <a
               href="https://wa.me/6285187153883"
               target="_blank"
-              class="inline-flex items-center gap-3 px-6 py-3 rounded-full bg-zinc-950 text-sm font-bold text-white hover:bg-red-600 transition-colors active:scale-95"
+              class="inline-flex items-center gap-3 px-6 py-3 rounded-full bg-zinc-950 text-sm font-bold text-white hover:bg-sky-600 transition-colors active:scale-95"
             >
               <span>Dukung kami</span>
               <UIcon

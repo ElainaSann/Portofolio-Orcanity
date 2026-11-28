@@ -1,9 +1,9 @@
 <script setup lang="ts">
 useSeoMeta({
- title: 'Tentang - Swarasa',
- description: 'Kenali lebih dekat Swarasa — portfolio showcase website yang menampilkan berbagai proyek website profesional.',
- ogTitle: 'Tentang - Swarasa',
- ogDescription: 'Kenali lebih dekat Swarasa — portfolio showcase website profesional.',
+ title: 'Tentang - Orcanity',
+ description: 'Kenali lebih dekat Orcanity — portfolio showcase website yang menampilkan berbagai proyek website profesional.',
+ ogTitle: 'Tentang - Orcanity',
+ ogDescription: 'Kenali lebih dekat Orcanity — portfolio showcase website profesional.',
  ogImage: '/logo.png'
 })
 
@@ -129,7 +129,7 @@ const onImgError = (idx: number) => { imgErrors.value[idx] = true }
  <div class="max-w-2xl">
  <p class="text-xs font-mono font-bold uppercase tracking-[0.3em] text-primary-500 mb-6">Tim Kami</p>
  <h1 class="text-4xl md:text-6xl font-black tracking-tight text-gray-900 leading-[1.05] mb-6">
- Tentang<br />Swarasa.
+ Tentang<br />Orcanity.
  </h1>
  <p class="text-base text-gray-500 leading-relaxed max-w-lg">
  Kami adalah tim kecil yang bergerak cepat — developer, engineer, dan builder yang fokus membangun produk digital berkualitas tinggi.

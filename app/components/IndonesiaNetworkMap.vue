@@ -148,7 +148,7 @@ onMounted(() => {
   dirLight.position.set(4, -6, 10)
   scene.add(dirLight)
 
-  const redGlowLight = new THREE.PointLight(0xef4444, 1.4, 20)
+  const redGlowLight = new THREE.PointLight(0x38bdf8, 1.4, 20)
   redGlowLight.position.set(0, 0, 4)
   scene.add(redGlowLight)
 
@@ -158,22 +158,22 @@ onMounted(() => {
   scene.add(mapGroup)
 
   // Subtle base grid
-  const gridHelper = new THREE.GridHelper(14, 22, 0xfecaca, 0xf4f4f5)
+  const gridHelper = new THREE.GridHelper(14, 22, 0xbae6fd, 0xf4f4f5)
   gridHelper.rotation.x = Math.PI / 2
   gridHelper.position.z = -0.05
   mapGroup.add(gridHelper)
 
-  // Extrude Indonesian islands in red
+  // Extrude Indonesian islands in light blue
   const islandMaterial = new THREE.MeshStandardMaterial({
-    color: 0xdc2626,
-    emissive: 0x7f1d1d,
+    color: 0x0ea5e9,
+    emissive: 0x0369a1,
     emissiveIntensity: 0.35,
     roughness: 0.35,
     metalness: 0.15
   })
 
   const wireMaterial = new THREE.LineBasicMaterial({
-    color: 0xfca5a5,
+    color: 0x7dd3fc,
     transparent: true,
     opacity: 0.55
   })
@@ -206,10 +206,10 @@ onMounted(() => {
   // Hub nodes
   const hubPositions: THREE.Vector3[] = []
   const nodeGeo = new THREE.SphereGeometry(0.085, 16, 16)
-  const nodeMat = new THREE.MeshBasicMaterial({ color: 0xef4444 })
+  const nodeMat = new THREE.MeshBasicMaterial({ color: 0x38bdf8 })
   const ringGeo = new THREE.RingGeometry(0.11, 0.16, 24)
   const ringMat = new THREE.MeshBasicMaterial({
-    color: 0xf87171,
+    color: 0x38bdf8,
     side: THREE.DoubleSide,
     transparent: true,
     opacity: 0.75
@@ -235,7 +235,7 @@ onMounted(() => {
   // 3D Network Threads (Arcs + moving data pulses)
   const curves: THREE.QuadraticBezierCurve3[] = []
   const arcMaterial = new THREE.LineBasicMaterial({
-    color: 0xef4444,
+    color: 0x38bdf8,
     transparent: true,
     opacity: 0.65
   })
@@ -265,7 +265,7 @@ onMounted(() => {
   pulseGeo.setAttribute('position', new THREE.BufferAttribute(pulsePositions, 3))
 
   const pulseMat = new THREE.PointsMaterial({
-    color: 0x991b1b,
+    color: 0x0369a1,
     size: 0.13,
     transparent: true,
     opacity: 0.95
@@ -368,14 +368,14 @@ onMounted(() => {
 </script>
 
 <template>
-  <div class="relative w-full aspect-[4/3] rounded-2xl border border-zinc-200 bg-gradient-to-br from-white via-red-50/30 to-zinc-50 overflow-hidden shadow-sm">
+  <div class="relative w-full aspect-[4/3] rounded-2xl border border-zinc-200 bg-gradient-to-br from-white via-sky-50/30 to-zinc-50 overflow-hidden shadow-sm">
     <div
       ref="containerRef"
       class="w-full h-full cursor-grab active:cursor-grabbing"
     />
     <div class="pointer-events-none absolute bottom-3 left-4 right-4 flex items-center justify-between text-[11px] font-mono text-zinc-500">
       <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-white/85 border border-zinc-200 shadow-xs">
-        <span class="w-2 h-2 rounded-full bg-red-500 animate-pulse" />
+        <span class="w-2 h-2 rounded-full bg-sky-500 animate-pulse" />
         <span class="font-semibold text-zinc-700">Indonesia Creator Network</span>
       </span>
       <span class="hidden sm:inline px-2.5 py-1 rounded-full bg-white/85 border border-zinc-200">
